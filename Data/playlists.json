@@ -1,0 +1,59 @@
+[
+    {
+        "name": "Amapiano Mix",
+        "songs": [
+            {
+                "title": "Is this Love(Amapiano Remix)",
+                "artist": "Dj SI.KODE",
+                "genre": "Amapiano",
+                "audio_file_path": "music/Amapiano/Bob Marley - Is this Love_ (Amapiano Remix) prod. by Dj SI.KODE .mp3"
+            },
+            {
+                "title": "Yes God",
+                "artist": "Oscar Mbo",
+                "genre": "Amapiano",
+                "audio_file_path": "music/Amapiano/Oscar Mbo_ KG Smallz and Kabza De Small - Yes God [Feat. Dearson].mp3"
+            }
+        ]
+    },
+    {
+        "name": "House",
+        "songs": [
+            {
+                "title": "NKOSItest",
+                "artist": "Kabza",
+                "genre": "Hostel",
+                "audio_file_path": "music/AfroTech/Darque_ Kabza De Small_ Dlala Thukzin - Nkosi (Visualizer) ft. Sino Msolo.mp3"
+            }
+        ]
+    },
+    {
+        "name": "Test1",
+        "songs": [
+            {
+                "title": "Asjabule",
+                "artist": "Masmusiq",
+                "genre": "Piano",
+                "audio_file_path": "music/DeepHouse/Asjabule.mp3"
+            },
+            {
+                "title": "You_Me",
+                "artist": "BlackCoffe",
+                "genre": "House",
+                "audio_file_path": null
+            },
+            {
+                "title": "Magumba",
+                "artist": "Skomota",
+                "genre": "Piano",
+                "audio_file_path": null
+            },
+            {
+                "title": "Vukani",
+                "artist": "Msaki",
+                "genre": "Amaoiano",
+                "audio_file_path": null
+            }
+        ]
+    }
+]

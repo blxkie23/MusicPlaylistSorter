@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Imported Demo Mix",
+        "songs": [
+            {
+                "title": "Demo Track",
+                "artist": "Demo Artist",
+                "genre": "Amapiano",
+                "audio_file_path": null
+            }
+        ]
+    }
+]
